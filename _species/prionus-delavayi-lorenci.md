@@ -10,23 +10,18 @@ taxonomy:
   tribe: 锯天牛族 Prionini
   genus: 锯天牛属 Prionus
 images:
-  - url: /assets/images/placeholder.jpg
-    caption: 待补充图片
+  - url: /assets/images/prionus-1.jpg
+    caption: 娄氏皱胸锯天牛 成虫
 ---
 
-# 娄氏皱胸锯天牛 (*Prionus delavayi lorenci*)
-
-## 分类地位
-- **科**：天牛科 (Cerambycidae)
-- **亚科**：锯天牛亚科 (Prioninae)
-- **族**：锯天牛族 (Prionini)
-- **属**：锯天牛属 (*Prionus*)
-
 ## 分类沿革
-*Prionus delavayi lorenci* Drumont et Komiya, 2006: 11. 
+*Prionus delavayi lorenci* Drumont et Komiya, 2006: 11. TL: China, Sichuan; TD: IRSNB. [1]
 
-- **TL (模式产地)**：中国四川 (China, Sichuan)
-- **TD (模式标本存放地)**：IRSNB (比利时皇家自然科学研究所)
+## 地理分布
+中国（福建、湖北、广东、贵州、江西、四川、陕西、西藏、云南、浙江）
 
-## 图片
-*(这里未来可以自动显示图片)*
+## 寄主信息
+*(待补充)*
+
+## 参考文献
+[1] Drumont A and Komiya Z. 2006. Première contribution à l'étude des Prionus Fabricius, 1775 de Chine: description de nouvelles espèces et notes systématiques (Coleoptera, Cerambycidae, Prioninae). Les Cahiers Magellanes, 56: 1-34.
