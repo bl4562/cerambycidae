@@ -1,0 +1,65 @@
+---
+layout: default
+---
+<div style="max-width: 900px; margin: 0 auto; padding: 20px; font-family: sans-serif;">
+  
+  <!-- 顶部标题区 -->
+  <div style="border-bottom: 2px solid #2e7d32; padding-bottom: 20px; margin-bottom: 20px;">
+    <h1 style="color: #2e7d32; margin-bottom: 5px;">{{ page.title }}</h1>
+    <h3 style="font-style: italic; color: #555; margin-top: 0;">
+      {{ page.scientific_name }} {{ page.author_year }}
+    </h3>
+  </div>
+
+  <!-- 基本信息区 -->
+  <div style="background-color: #f8f9fa; padding: 15px; border-radius: 5px; margin-bottom: 20px;">
+    <h4 style="margin-top: 0; color: #333;">分类地位</h4>
+    <ul style="list-style-type: none; padding-left: 0;">
+      <li><strong>科</strong>：{{ page.taxonomy.family }}</li>
+      <li><strong>亚科</strong>：{{ page.taxonomy.subfamily }}</li>
+      <li><strong>族</strong>：{{ page.taxonomy.tribe }}</li>
+      <li><strong>属</strong>：{{ page.taxonomy.genus }}</li>
+    </ul>
+  </div>
+
+  <!-- 正文内容（包含分类沿革） -->
+  <div style="line-height: 1.6; margin-bottom: 30px;">
+    {{ content }}
+  </div>
+
+  <!-- 图片选项卡（原生 HTML/CSS 实现） -->
+  <div style="margin-top: 30px;">
+    <h4 style="border-left: 4px solid #2e7d32; padding-left: 10px;">物种图库</h4>
+    
+    <!-- 选项卡按钮 -->
+    <div style="display: flex; gap: 10px; margin-bottom: 15px; border-bottom: 1px solid #ddd; padding-bottom: 10px;">
+      {% for image in page.images %}
+        <button onclick="showImage({{ forloop.index }})" style="padding: 8px 16px; background: #f0f0f0; border: 1px solid #ccc; cursor: pointer; border-radius: 4px;">
+          图片 {{ forloop.index }}
+        </button>
+      {% endfor %}
+    </div>
+
+    <!-- 选项卡内容 -->
+    {% for image in page.images %}
+      <div class="image-tab-content" id="image-{{ forloop.index }}" style="display: {% if forloop.first %}block{% else %}none{% endif %}; text-align: center;">
+        <img src="{{ image.url | relative_url }}" alt="{{ image.caption }}" style="max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        <p style="color: #666; margin-top: 10px;">{{ image.caption }}</p>
+      </div>
+    {% endfor %}
+  </div>
+
+</div>
+
+<!-- 控制选项卡切换的简单 JS -->
+<script>
+function showImage(index) {
+  // 隐藏所有图片
+  var contents = document.getElementsByClassName('image-tab-content');
+  for (var i = 0; i < contents.length; i++) {
+    contents[i].style.display = 'none';
+  }
+  // 显示当前选中的图片
+  document.getElementById('image-' + index).style.display = 'block';
+}
+</script>
