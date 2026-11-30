@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: species
 title: 娄氏皱胸锯天牛
 scientific_name: Prionus delavayi lorenci
 author_year: Drumont et Komiya, 2006
